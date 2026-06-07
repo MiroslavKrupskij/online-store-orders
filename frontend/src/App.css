@@ -1,0 +1,305 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4efe6;
+  color: #2f261f;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  background: linear-gradient(135deg, #2f5d50, #6f4e37);
+  color: #fff8ed;
+  padding: 28px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.header p {
+  margin: 8px 0 0;
+}
+
+.cart-badge {
+  background: #fff8ed;
+  color: #2f5d50;
+  padding: 12px 18px;
+  border-radius: 18px;
+  font-weight: bold;
+}
+
+.main {
+  padding: 30px 50px;
+}
+
+.message {
+  margin: 20px 50px 0;
+  padding: 14px 18px;
+  background: #d7ead7;
+  border-left: 5px solid #2f5d50;
+  border-radius: 8px;
+  color: #234238;
+  font-weight: bold;
+}
+
+.section {
+  background: #fffaf2;
+  padding: 24px;
+  margin-bottom: 28px;
+  border-radius: 18px;
+  box-shadow: 0 4px 14px rgba(47, 38, 31, 0.12);
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section h2 {
+  margin-top: 0;
+  color: #2f5d50;
+}
+
+.search-form {
+  display: flex;
+  gap: 10px;
+}
+
+.search-form input {
+  width: 250px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cbbda9;
+  border-radius: 10px;
+  background: #fff;
+  color: #2f261f;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+button {
+  border: none;
+  background: #2f5d50;
+  color: #fffaf2;
+  padding: 11px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #24493f;
+}
+
+button.danger {
+  background: #8b3a2f;
+}
+
+button.danger:hover {
+  background: #6f2e25;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.product-card {
+  background: #f4efe6;
+  padding: 18px;
+  border-radius: 16px;
+  border: 1px solid #ded1bc;
+}
+
+.product-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 14px;
+  background: #ddd;
+}
+
+.product-card h3 {
+  margin-bottom: 6px;
+  color: #3f2f23;
+}
+
+.category {
+  color: #2f5d50;
+  font-weight: bold;
+}
+
+.product-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.panel {
+  background: #f4efe6;
+  border-radius: 16px;
+  padding: 18px;
+  border: 1px solid #ded1bc;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 14px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #d7c8b4;
+}
+
+.cart-item h4 {
+  margin: 0 0 4px;
+}
+
+.cart-item p {
+  margin: 0;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.quantity-controls button {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+}
+
+.quantity-controls span {
+  min-width: 25px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.cart-total {
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 2px solid #2f5d50;
+}
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.order-card {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 18px;
+  background: #f4efe6;
+  border: 1px solid #ded1bc;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.order-card h3,
+.order-card h4 {
+  margin-top: 0;
+}
+
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.report-card {
+  background: #f4efe6;
+  border: 1px solid #ded1bc;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.report-card span {
+  display: block;
+  color: #6f4e37;
+  margin-bottom: 8px;
+}
+
+.report-card strong {
+  color: #2f5d50;
+  font-size: 20px;
+}
+
+@media (max-width: 1000px) {
+  .products-grid,
+  .two-columns,
+  .order-card,
+  .report-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title,
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .main,
+  .header {
+    padding: 24px;
+  }
+
+  .message {
+    margin: 20px 24px 0;
+  }
+
+  .search-form {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .search-form input {
+    width: 100%;
+  }
+}
